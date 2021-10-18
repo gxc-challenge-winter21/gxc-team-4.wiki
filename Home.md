@@ -18,18 +18,22 @@ differences to rural mobility:
 * better infrastructure
 
 Urban Mobility Alternatives:
+
 Owned
 * Bike
 * Car
+
 Public Transportation
 * Subways
 * Busses
 * Railway
 * On-Demand Ridepooling
+
 Shared Mobility
 * Car Sharing
 * Bike Sharing
 * E-Scooter Sharing
+
 Others
 * Walking
 * Taxis
