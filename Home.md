@@ -18,21 +18,21 @@ differences to rural mobility:
 * better infrastructure
 
 Urban Mobility Alternatives:
-1.	Owned
-a.	Bike
-b.	Car
-2.	Public Transportation
-a.	Subways
-b.	Busses
-c.	Railway
-d.	On-Demand Ridepooling
-3.	Shared Mobility
-a.	Car Sharing
-b.	Bike Sharing
-c.	E-Scooter Sharing
-4.	Others
-a.	Walking
-b.	Taxis
+Owned
+* Bike
+* Car
+Public Transportation
+* Subways
+* Busses
+* Railway
+* On-Demand Ridepooling
+Shared Mobility
+* Car Sharing
+* Bike Sharing
+* E-Scooter Sharing
+Others
+* Walking
+* Taxis
 
 How to be successful in Urban Mobility
 * High availability
