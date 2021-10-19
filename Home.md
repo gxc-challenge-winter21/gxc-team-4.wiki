@@ -21,12 +21,12 @@ Positive aspects about passenger rail vehicles
 -	It’s allowed for everyone 
 
 
-Bikes
+## Bikes
 
 
-Rental Bikes
+## Rental Bikes
 
-Folding Bikes
+## Folding Bikes
 
 ## Urban Areas
 differences to rural mobility:
@@ -64,5 +64,4 @@ Where you could make compromises in Urban Mobility
 * long-distance capability
 * off-road capability
 
-
-Rural Areas
+## Rural Areas
