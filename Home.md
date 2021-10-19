@@ -34,7 +34,7 @@ differences to rural mobility:
 * more mobility alternatives to choose
 * better infrastructure
 
-Urban Mobility Alternatives:
+## Urban Mobility Alternatives:
 
 Owned
 * Bike
