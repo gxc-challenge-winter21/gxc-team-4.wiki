@@ -28,13 +28,13 @@ Rental Bikes
 
 Folding Bikes
 
-### Urban Areas
+## Urban Areas
 differences to rural mobility:
 * higher transportation Volume
 * more mobility alternatives to choose
 * better infrastructure
 
-## Urban Mobility Alternatives:
+Urban Mobility Alternatives:
 
 Owned
 * Bike
