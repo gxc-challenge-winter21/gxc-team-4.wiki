@@ -1,7 +1,6 @@
 In San Luis Obispo (local town of a member), this is how they integrate bikes into their transportation system:
 * There is an app for bike maps/routes (https://slocity.maps.arcgis.com/apps/Viewer/index.html?appid=26dbd38b9b46474a9f067ace6a453fc4) 
 * Some buses have racks (https://www.slocity.org/government/department-directory/public-works/slo-transit/general-service-information) 
-![](https://www.slocity.org/home/showpublishedimage/12064/636746806069530000)
 * Most people bike on campus because there are bike paths. Closer distance they use bikes (downtown) and farther distances, they use cars 
 * Most people who are into biking do it for recreational purposes and exercise 
 
@@ -22,3 +21,5 @@ How/where can you store the folding bike?
 
 How to implement secure GPS tracking & lock? 
 *They are done on electric scooters and bikes. The implementation should be the same to prevent theft. 
+
+![](https://www.slocity.org/home/showpublishedimage/12064/636746806069530000)
