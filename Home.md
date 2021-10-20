@@ -101,6 +101,123 @@ Different providers for renting bikes:
 > - Otherwise charge of 1.00€
 * Surcharge for returning bikes at forbidden parking locations up to 50.00€
 
+### [MVG Rad](https://www.mvg.de/services/mobile-services/mvg-rad.html )
+* Overview costs Einzelnutzung
+<table>
+    <tr>
+        <td>Pay as you go</td>
+        <td>Standard</td>
+        <td>MVG IsarCardAbo subscribers</td>
+        <td>Students</td>
+    </tr>
+    <tr>
+        <td>Daily rate</td>
+        <td>0.08€/minute</td>
+        <td>0.05€/minute</td>
+        <td>0.05€/minute</td>
+    </tr>
+    <tr>
+        <td>Maximum daily rate</td>
+        <td>12.00€/24 hours</td>
+        <td>12.00€/24 hours</td>
+        <td>12.00€/24 hours</td>
+    </tr>
+</table>
+
+* Overview costs Prepaid
+<table>
+    <tr>
+        <td>Prepaid</td>
+        <td>Standard</td>
+        <td>MVG IsarCardAbo subscribers</td>
+        <td>Students</td>
+    </tr>
+    <tr>
+        <td>500 minutes</td>
+        <td>25.00€</td>
+        <td>20.00€</td>
+        <td>15.00€</td>
+    </tr>
+    <tr>
+        <td>1.000 minutes</td>
+        <td>35.00€</td>
+        <td>30.00€</td>
+        <td>25.00€</td>
+    </tr>
+    <tr>
+        <td>Daily rate after credit is used up</td>
+        <td>0.08€/minute</td>
+        <td>0.05€/minute</td>
+        <td>0.05€/minute</td>
+    </tr>
+    <tr>
+        <td>Maximum daily rate</td>
+        <td>12.00€/24 hours</td>
+        <td>12.00€/24 hours</td>
+        <td>12.00€/24 hours</td>
+    </tr>
+</table>
+
+* Overview costs Packages
+<table>
+    <tr>
+        <td>Packages</td>
+        <td>Standard</td>
+        <td>MVG IsarCardAbo subscribers</td>
+        <td>Students</td>
+    </tr>
+    <tr>
+        <td>Price 1 month</td>
+        <td>8.00€</td>
+        <td>6.00€</td>
+        <td>4.00€</td>
+    </tr>
+    <tr>
+        <td>Price 3 months</td>
+        <td>16.00€</td>
+        <td>12.00€</td>
+        <td>8.00€</td>
+    </tr>
+    <tr>
+        <td>Price 6 months</td>
+        <td>24.00€</td>
+        <td>18.00€</td>
+        <td>12.00€</td>
+    </tr>
+    <tr>
+        <td>Price 12 months</td>
+        <td>36.00€</td>
+        <td>24.00€</td>
+        <td>18.00€</td>
+    </tr>
+    <tr>
+        <td>Free minutes</td>
+        <td>30 minutes/day</td>
+        <td>30 minutes/day</td>
+        <td>30 minutes/day</td>
+    </tr>
+    <tr>
+        <td>Daily rate after free minutes are used up</td>
+        <td>0.05€/minute</td>
+        <td>0.05€/minute</td>
+        <td>0.05€/minute</td>
+    </tr>
+    <tr>
+        <td>Maximum daily rate</td>
+        <td>10.50€/24 hours</td>
+        <td>10.50€/24 hours</td>
+        <td>10.50€/24 hours</td>
+    </tr>
+</table>
+
+* Registration once in the app "MVG more"
+* How to rent a bike
+* > Select an available MVG bike or e-bike nearby from the map in the app
+* > By clicking on the button to rent a bike, you receive a PIN to unlock the bike
+* Return of the bikes
+* > Get 10 free minutes by parking the bike at one of the MVG bike stations in the city
+* > Returning the bikes in the district to station
+* 4.000 rental bikes in the entire city and district of Munich
 
 ## Folding Bikes
 
