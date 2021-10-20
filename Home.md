@@ -20,11 +20,7 @@ Positive aspects about passenger rail vehicles
 -	No traffic 
 -	It’s allowed for everyone 
 
-
 ## Bikes
-
-
-## Rental Bikes
 In San Luis Obispo (local town of a member), this is how they integrate bikes into their transportation system:
 * There is an app for bike maps/routes (https://slocity.maps.arcgis.com/apps/Viewer/index.html?appid=26dbd38b9b46474a9f067ace6a453fc4) 
 * Some buses have racks (https://www.slocity.org/government/department-directory/public-works/slo-transit/general-service-information) 
@@ -49,6 +45,62 @@ How/where can you store the folding bike?
 
 How to implement secure GPS tracking & lock? 
 *They are done on electric scooters and bikes. The implementation should be the same to prevent theft. 
+
+## Rental Bikes
+Different providers for renting bikes:
+1. Call a Bike / DB Connect
+2. MVG Rad
+3. Donkey Republic
+4. Freie Lastenradl
+5. nextbike
+
+### [Call a Bike](https://www.callabike.de/de?gclid=EAIaIQobChMI46bQ28jY8wIV1RkGAB1ZmwCIEAAYASAAEgJEo_D_BwE)
+* Overview costs
+<table>
+    <tr>
+        <td>Rental</td>
+        <td>Light-Tarif</td>
+        <td>Basis-Tarif</td>
+        <td>Komfort-Tarif</td>
+    </tr>
+    <tr>
+        <td>Annual fee</td>
+        <td>-</td>
+        <td>3.00€</td>
+        <td>48.00€ or 4.00€ per month</td>
+    </tr>
+    <tr>
+        <td>Daily rate</td>
+        <td>0.10€/minute</td>
+        <td>1.00€/30 minutes</td>
+        <td>0.00€/first 30 minutes, then 1.00€/30 minutes</td>
+    </tr>
+    <tr>
+        <td>Maximum daily rate</td>
+        <td>9.00€/24 hours</td>
+        <td>9.00€/24 hours</td>
+        <td>9.00€/24 hours</td>
+    </tr>
+    <tr>
+        <td>Number of bikes</td>
+        <td>1 bike on the same customer ID at the same time</td>
+        <td>2 bikes on the same customer ID at the same time</td>
+        <td>Additional partner bike for 29.00€/year or 7.00€/month</td>
+    </tr>
+</table>
+
+* Registration
+> - Free of charge: online, smartphone app, terminal of a Call a Bike Station
+> - Fee of 5.00€: telephone customer service
+* Bonus packages
+> - BonusPaket10 - price 10.00€, travel credit 12.00€
+> - BonusPaket20 - price 20.00€, travel credit 25.00€
+* A break from driving during the rental as a regular paid rental period
+* Flex Fee
+> - No charge by returning bikes at defined parking stations in the city
+> - Otherwise charge of 1.00€
+* Surcharge for returning bikes at forbidden parking locations up to 50.00€
+
 
 ## Folding Bikes
 
