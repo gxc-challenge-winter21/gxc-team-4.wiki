@@ -1,5 +1,3 @@
-# Research
-
 ## Rail
 
 Passenger rail vehicles: Trambahn, S-Bahn, Zug, U-Bahn
