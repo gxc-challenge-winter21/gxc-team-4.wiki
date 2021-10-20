@@ -1,4 +1,4 @@
-### Integration of Bikes in San Luis Obispo
+### Integration of bikes in San Luis Obispo
 * There is an app for bike maps/routes (https://slocity.maps.arcgis.com/apps/Viewer/index.html?appid=26dbd38b9b46474a9f067ace6a453fc4) 
 * Some buses have racks (https://www.slocity.org/government/department-directory/public-works/slo-transit/general-service-information) 
 * Most people bike on campus because there are bike paths. Closer distance they use bikes (downtown) and farther distances, they use cars 
