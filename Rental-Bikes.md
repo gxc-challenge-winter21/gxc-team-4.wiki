@@ -1,11 +1,11 @@
-Different providers for renting bikes:
-1. Call a Bike / DB Connect
-2. MVG Rad
-3. Donkey Republic
-4. Freie Lastenradl
-5. nextbike
+## Providers for renting bikes
+1. [Call a Bike / DB Connect](https://www.callabike.de/de?gclid=EAIaIQobChMI46bQ28jY8wIV1RkGAB1ZmwCIEAAYASAAEgJEo_D_BwE)
+2. [MVG Rad](https://www.mvg.de/services/mobile-services/mvg-rad.html)
+3. [Donkey Republic](https://www.donkey.bike/cities/bike-rental-utrecht/?gclid=EAIaIQobChMIv6fX78zY8wIV2vZRCh1ilALZEAAYASAAEgISL_D_BwE)
+4. [Freie Lastenradl](https://www.freie-lastenradl.de/)
+5. [nextbike](https://www.nextbike.de/de/)
 
-## [Call a Bike](https://www.callabike.de/de?gclid=EAIaIQobChMI46bQ28jY8wIV1RkGAB1ZmwCIEAAYASAAEgJEo_D_BwE)
+## Call a Bike
 * Registration
 > - Free of charge: online, smartphone app, terminal of a Call a Bike Station
 > - Fee of 5.00€: telephone customer service
@@ -52,7 +52,7 @@ Different providers for renting bikes:
 > - Otherwise charge of 1.00€
 * Surcharge for returning bikes at forbidden parking locations up to 50.00€
 
-## [MVG Rad](https://www.mvg.de/services/mobile-services/mvg-rad.html)
+## MVG Rad
 * Registration once in the app "MVG more"
 * Overview costs Einzelnutzung (without contract term)
 <table>
@@ -170,7 +170,7 @@ Different providers for renting bikes:
 * > Returning the bikes in the district to station
 * 4.000 rental bikes in the entire city and district of Munich
 
-## [Donkey Republic](https://www.donkey.bike/cities/bike-rental-utrecht/?gclid=EAIaIQobChMIv6fX78zY8wIV2vZRCh1ilALZEAAYASAAEgISL_D_BwE)
+## Donkey Republic
 * Registration once in the app
 * Overview costs
 <table>
@@ -214,13 +214,13 @@ Different providers for renting bikes:
 * Renting up to 5 bikes per account
 * Selected cities in Denmark, Netherlands, Sweden, Spain, Germany, France, Hungary, UK
 
-## [Freie Lastenradl](https://www.freie-lastenradl.de/)
+## Freie Lastenradl
 * Registration once online via e-mail
 * Bike rental in Munich and surrounding
 * Freely accessible to everyone
 * Is supported by memberships, donations and advertising
 
-## [nextbike](https://www.nextbike.de/de/)
+## nextbike
 *  Registration via app or website
 * > Payment and credit of 1.00€ to verify the payment
 * Overview costs in Germany
