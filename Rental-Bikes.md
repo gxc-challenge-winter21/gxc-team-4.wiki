@@ -6,10 +6,10 @@
 5. [nextbike](https://www.nextbike.de/de/)
 
 ## Call a Bike
-* Registration
-> - Free of charge: online, smartphone app, terminal of a Call a Bike Station
-> - Fee of 5.00€: telephone customer service
-* Overview costs
+- Registration
+  - Free of charge: online, smartphone app, terminal of a Call a Bike Station
+  - Fee of 5.00€: telephone customer service
+- Overview costs
 <table>
     <tr>
         <td>Rental</td>
@@ -43,18 +43,18 @@
     </tr>
 </table>
 
-* Bonus packages
-> - BonusPaket10 - price 10.00€, travel credit 12.00€
-> - BonusPaket20 - price 20.00€, travel credit 25.00€
-* A break from driving during the rental as a regular paid rental period
-* Flex Fee
-> - No charge by returning bikes at defined parking stations in the city
-> - Otherwise charge of 1.00€
-* Surcharge for returning bikes at forbidden parking locations up to 50.00€
+- Bonus packages
+  - BonusPaket10 - price 10.00€, travel credit 12.00€
+  - BonusPaket20 - price 20.00€, travel credit 25.00€
+- A break from driving during the rental as a regular paid rental period
+- Flex Fee
+  - No charge by returning bikes at defined parking stations in the city
+  - Otherwise charge of 1.00€
+- Surcharge for returning bikes at forbidden parking locations up to 50.00€
 
 ## MVG Rad
-* Registration once in the app "MVG more"
-* Overview costs Einzelnutzung (without contract term)
+- Registration once in the app "MVG more"
+- Overview costs Einzelnutzung (without contract term)
 <table>
     <tr>
         <td>Pay as you go</td>
@@ -110,7 +110,7 @@
     </tr>
 </table>
 
-* Overview costs Packages (with contract term)
+- Overview costs Packages (with contract term)
 <table>
     <tr>
         <td>Packages</td>
@@ -162,17 +162,17 @@
     </tr>
 </table>
 
-* How to rent a bike
-* > Select an available MVG bike or e-bike nearby from the map in the app
-* > By clicking on the button to rent a bike, you receive a PIN to unlock the bike
-* Return of the bikes
-* > Get 10 free minutes by parking the bike at one of the MVG bike stations in the city
-* > Returning the bikes in the district to station
-* 4.000 rental bikes in the entire city and district of Munich
+- How to rent a bike
+  - Select an available MVG bike or e-bike nearby from the map in the app
+  - By clicking on the button to rent a bike, you receive a PIN to unlock the bike
+- Return of the bikes
+  - Get 10 free minutes by parking the bike at one of the MVG bike stations in the city
+  - Returning the bikes in the district to station
+- 4.000 rental bikes in the entire city and district of Munich
 
 ## Donkey Republic
-* Registration once in the app
-* Overview costs
+- Registration once in the app
+- Overview costs
 <table>
     <tr>
         <td>Time</td>
@@ -204,32 +204,32 @@
     </tr>
 </table>
 
-* Membership
-* > 15.00€/month to rent a bike for 12 hours as often as you like
-* How to rent a bike
-* > The map in the app shows where the next station is
-* > Unlocking the bike vai Bluetooth
-* > Taking breaks are possible by lock and undlock the bike without ending the rental
-* > Taking the bike to a drop-off location and select "End Rental" in the app to end the rental
-* Renting up to 5 bikes per account
-* Selected cities in Denmark, Netherlands, Sweden, Spain, Germany, France, Hungary, UK
+- Membership
+  - 15.00€/month to rent a bike for 12 hours as often as you like
+- How to rent a bike
+  - The map in the app shows where the next station is
+  - Unlocking the bike vai Bluetooth
+  - Taking breaks are possible by lock and undlock the bike without ending the rental
+  - Taking the bike to a drop-off location and select "End Rental" in the app to end the rental
+- Renting up to 5 bikes per account
+- Selected cities in Denmark, Netherlands, Sweden, Spain, Germany, France, Hungary, UK
 
 ## Freie Lastenradl
-* Registration once online via e-mail
-* Bike rental in Munich and surrounding
-* Freely accessible to everyone
-* Is supported by memberships, donations and advertising
+- Registration once online via e-mail
+- Bike rental in Munich and surrounding
+- Freely accessible to everyone
+- Is supported by memberships, donations and advertising
 
 ## nextbike
-*  Registration via app or website
-* > Payment and credit of 1.00€ to verify the payment
-* Overview costs in Germany
-* > Daily rate 1.00€/minute
-* > Maximum daily rate 15.00€/24 hours
-* > But: prices differ in some cities
-* > Special conditions for public transport subscribers and students
-* Available in over 300 cities and more than 25 countries, like Berlin, Warsaw and Budapest
-* Rent bikes via app, hotline, terminal, bike computer (see [location search](https://www.nextbike.de/de/standorte/))
-* Returning bikes at offical stations or within a flex zone (on any public road)
-* Cross-city returns are possible, but only in network systems
-* Fee of 20.00€ for returning the bike improperly
+- Registration via app or website
+  - Payment and credit of 1.00€ to verify the payment
+- Overview costs in Germany
+  - Daily rate 1.00€/minute
+  - Maximum daily rate 15.00€/24 hours
+  - But: prices differ in some cities
+  - Special conditions for public transport subscribers and students
+- Available in over 300 cities and more than 25 countries, like Berlin, Warsaw and Budapest
+- Rent bikes via app, hotline, terminal, bike computer (see [location search](https://www.nextbike.de/de/standorte/))
+- Returning bikes at offical stations or within a flex zone (on any public road)
+- Cross-city returns are possible, but only in network systems
+- Fee of 20.00€ for returning the bike improperly
