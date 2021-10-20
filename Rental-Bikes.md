@@ -1,4 +1,3 @@
-# Rental Bikes
 Different providers for renting bikes:
 1. Call a Bike / DB Connect
 2. MVG Rad
