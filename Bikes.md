@@ -1,5 +1,3 @@
-# Bikes
-
 In San Luis Obispo (local town of a member), this is how they integrate bikes into their transportation system:
 * There is an app for bike maps/routes (https://slocity.maps.arcgis.com/apps/Viewer/index.html?appid=26dbd38b9b46474a9f067ace6a453fc4) 
 * Some buses have racks (https://www.slocity.org/government/department-directory/public-works/slo-transit/general-service-information) 
