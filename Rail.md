@@ -1,5 +1,3 @@
-# Rail
-
 Passenger rail vehicles: Trambahn, S-Bahn, Zug, U-Bahn
 
 Public acknowledged problems of public transportation
