@@ -1,34 +1,34 @@
-differences to rural mobility:
+### Differences to rural mobility
 * higher transportation Volume
 * more mobility alternatives to choose
 * better infrastructure
 
-Urban Mobility Alternatives:
+### Urban Mobility Alternatives
 
-Owned
+#### Owned
 * Bike
 * Car
 
-Public Transportation
+#### Public Transportation
 * Subways
 * Buses
 * Railway
 * On-Demand Ridepooling
 
-Shared Mobility
+#### Shared Mobility
 * Car Sharing
 * Bike Sharing
 * E-Scooter Sharing
 
-Others
+#### Others
 * Walking
 * Taxis
 
-How to be successful in Urban Mobility
+### How to be successful in Urban Mobility
 * High availability
 * Competitive pricing
 * Low space requirement
 
-Where you could make compromises in Urban Mobility
+### Where you could make compromises in Urban Mobility
 * long-distance capability
 * off-road capability
