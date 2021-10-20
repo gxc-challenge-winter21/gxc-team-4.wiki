@@ -1,15 +1,16 @@
-In San Luis Obispo (local town of a member), this is how they integrate bikes into their transportation system:
+### Integration of Bikes in San Luis Obispo
 * There is an app for bike maps/routes (https://slocity.maps.arcgis.com/apps/Viewer/index.html?appid=26dbd38b9b46474a9f067ace6a453fc4) 
 * Some buses have racks (https://www.slocity.org/government/department-directory/public-works/slo-transit/general-service-information) 
 * Most people bike on campus because there are bike paths. Closer distance they use bikes (downtown) and farther distances, they use cars 
 * Most people who are into biking do it for recreational purposes and exercise 
 
-Does Netherlands use folding bike system? 
+### Folding bikes in the Netherlands
 These links are accounts of students who traveled to the Netherlands to research about their bike-sharing system:
 https://coordinates.ce.gatech.edu/dutch-transit-bike-train-and-tram 
 https://coordinates.ce.gatech.edu/tags/netherlands-post-number/7-transit-and-bike-integration 
 *The Dutch have a huge parking garage for bikes in the train station, also one could bike to the garage or sometimes they have a train. 
 
+### Bikes in Germany
 Bike usage and statistics in urban and rural areas in Germany:
 https://www.bmvi.de/SharedDocs/DE/Anlage/K/cycling-monitor-germany-2019-selected-results.pdf?__blob=publicationFile 
 
@@ -22,4 +23,7 @@ How/where can you store the folding bike?
 How to implement secure GPS tracking & lock? 
 *They are done on electric scooters and bikes. The implementation should be the same to prevent theft. 
 
+<br><br><br><br>
+
 ![](https://www.slocity.org/home/showpublishedimage/12064/636746806069530000)
+*Bikeracks on buses in San Luis Obispo*
