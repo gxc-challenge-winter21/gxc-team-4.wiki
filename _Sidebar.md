@@ -6,4 +6,4 @@
   - [Folding Bikes](Folding-Bikes)
   - [Urban Areas](Urban-Areas)
   - [Rural Areas](Rural-Areas)
-- [Problem Statement & Empathy Map](Problem Statement & Empathy Map)
+- [Problem Statement & Empathy Map](https://github.com/gxc-challenge-winter21/gxc-team-4/wiki/Problem-Statement-&-Empathy-Map)
