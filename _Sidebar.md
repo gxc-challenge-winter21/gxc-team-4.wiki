@@ -8,3 +8,5 @@
   - [Rural Areas](Rural-Areas)
 - [Problem Statement & Empathy Map](Problem-Statement-&-Empathy-Map)
 - [Prototype](Prototype)
+  - [Prototyping Sprint 1](Prototyping-Sprint-1)
+  - [Prototyping Sprint 2](Prototyping-Sprint-2)
