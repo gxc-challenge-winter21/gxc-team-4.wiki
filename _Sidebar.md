@@ -12,7 +12,8 @@
 
 ***
 # Problem Solving
-- [Problem Statement & Empathy Map](Problem-Statement-&-Empathy-Map)
+- [Empathy Map](Empathy-Map)
+- [Problem Statement](Problem-Statement)
 - [Business Model Canvas](Business-Model-Canvas)
 
 ***
