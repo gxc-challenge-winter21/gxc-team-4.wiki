@@ -1,1 +1,1 @@
-## BMC
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/20211115_business_model_canvas.png)
