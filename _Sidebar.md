@@ -7,6 +7,7 @@
   - [Urban Areas](Urban-Areas)
   - [Rural Areas](Rural-Areas)
 - [Problem Statement & Empathy Map](Problem-Statement-&-Empathy-Map)
+- [Business Model Canvas](Business-Model-Canvas)
 - [Prototype](Prototype)
   - [Prototyping Sprint 1](Prototyping-Sprint-1)
   - [Prototyping Sprint 2](Prototyping-Sprint-2)
