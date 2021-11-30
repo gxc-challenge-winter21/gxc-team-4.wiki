@@ -1,6 +1,6 @@
 ### Possible transportations for rural areas in Germany
 [Auf dem Land ist der Linienbus ein Auslaufmodell](https://www.spiegel.de/auto/nahverkehr-auf-dem-land-auf-dem-land-ist-der-linienbus-ein-auslaufmodell-a-d9ee54b7-c14d-43e1-a9de-1c326df91d24)
-* Instead of regular bus and train rides, shifting to a mor on demand approach for remote locations
+* Instead of regular bus and train rides, shifting to a more on demand approach for remote locations
 * Beeing tested in the Rhein-Main region where mor than a quarter of people singed up for the service
 * Combining on-demand and ridesharing to bring prices down
 * Still there is a problem for the people to get to the stations, 
