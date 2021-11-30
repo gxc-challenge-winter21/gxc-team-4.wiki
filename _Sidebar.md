@@ -1,4 +1,6 @@
 # Home
+
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/reCyclers_logo.png)
 - [Home](Home)
 
 ***
