@@ -29,4 +29,4 @@
 ***
 # Final Presentation
  - [Elevator Pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/wiki/Presentation#elevator-pitch)
- - [Presentation](#final-presentation)
+ - [Presentation](Presentation/#final-presentation)
