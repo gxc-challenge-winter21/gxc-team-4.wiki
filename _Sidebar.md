@@ -28,5 +28,5 @@
 
 ***
 # Final Presentation
- - [Presentation](Presentation)
+ - [Elevator Pitch](Presentation)
  - [Presentation](Presentation)
