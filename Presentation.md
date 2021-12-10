@@ -1,3 +1,6 @@
+# Elevator Pitch
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_elevator_pitch.png)
+Link to the PDF version of the [elevator pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_elevator_pitch.pdf)
 # Final Presentation
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie1.PNG)
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie2.PNG)
@@ -13,3 +16,5 @@
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie12.PNG)
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie13.PNG)
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie14.PNG)
+
+Link to the PDF version of the [presentation](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_final_presentation.pdf)
