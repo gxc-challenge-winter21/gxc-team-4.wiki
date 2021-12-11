@@ -11,8 +11,16 @@ This already narrows down the customer segments significally, why we also had a 
 As the end user of the product is either the employee or student the business model becomes a B2B2C model.
 
 ### Channels
+Our Main Channel for interaction with the end User is going to be the provided #reCyclers App. All standardised user interactions gonna take place here.
+
+For us to reach out to the Companies we are using a sales and marketing team. They use e-mails, phone and inperson meetings. In addition, a key account manager is available for each company as a contact person.
+
+For the initial setup of the Folding Bike Lockers we use our own setup team. They use a Truck to deliver and setup the Folding Bike Lockers and the booked Folding Bikes for the Short-Term Renting Service.
 
 ### Customer Relationships
+For our Customer Relationships we are also offering the Companyes to print custom Advertisment on the Companyes Bikes.
+
+In addition to the subscription model we also provide maintenance for the bikes and a reward system for all employes to insentivise the use of environmentally friendly transportation.
 
 ### Value Proposition
 
