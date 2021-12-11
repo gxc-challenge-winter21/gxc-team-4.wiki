@@ -2,3 +2,17 @@
 
 Prototyping is an essential part of developing new ideas and business models. We decided to use the Figma application as it provides us with flexibility in designing a visible prototype. 
 [Figma Prototype 1](https://www.figma.com/file/HYdziUK5fioQUm6lxr5923/Smartphone-App?node-id=10%3A27)
+
+In the first sprint, the focus was on creating the basic layout for the app in such a way that all the intended functions were integrated. At the same time, a clear and intuitive user experience should be created.
+The functions to be accommodated in the first iteration were:
+- Routing functionality:
+One of the main components of the app is the routing logic. With this, the user should get suggestions for the optimal route by simply entering the starting point and destination. The main focus here is on the integration of the folding bike service. Routes can also be combinations of bike routes and public transport. 
+
+- Profile Screen
+In order to design a personalised environment for the respective company, but also for individual users, person-specific user profiles are required. The user should later be able to manage account information such as personal data, payment information and EcoPoints.
+
+- Service overview
+The service overview should show the user all mobility services available from the company. By clicking on the respective service, a more detailed overview of the respective service will be displayed.
+
+- EcoPoints Store
+The EcoPoint Store is intended to give users an additional incentive to make their mobility more sustainable. For this purpose, distances travelled by bicycle or public transport, for example, are rewarded with EcoPoints. These EcoPoints are credited to the user. Once they have collected enough EcoPoints, they can use them to buy small goodies from the EcoPoints Store.
