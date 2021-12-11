@@ -29,6 +29,10 @@ In addition to the subscription model we also provide maintenance for the bikes 
 ### Key Resources
 
 ### Key Partners
+The partners for this project are very important so we decided to put in any partners we might need, like a law office to help in legal topics.
+Also we considered the companies and universities as partners to get more people to use the service.
+
+For the main partners we see four key players that are essential for the service to work. 
 
 ### Cost Structure
 
