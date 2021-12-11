@@ -27,6 +27,10 @@ In addition to the subscription model we also provide maintenance for the bikes 
 ### Key Activities
 
 ### Key Resources
+Our Key Resources can be divided into 3 main Groups. The Digital, Physical and Human Resources.
+Our main digital resourse is going to be the #reCyclers App wich is going to provide the end user all the functionallity to use the provided Services. In addition to that we are going to need some infrastructore to host the backend logic.
+For our Physical Resources there are obviusly the Folding Bikes and the Lockers wich are the core products. In addition to that we are also going to need Delivery Trucks to setup the Lockers and the Bikes.
+The human resources are going to be a delivery team that delivers the lockers and folding bikes to the companies, a app maintenance team to fix bugs, apply security fixes and provide updates, a sales and marketing team that markets our product to potential Customers and sells our product and finaly an HR and Finance team.
 
 ### Key Partners
 The partners for this project are very important so we decided to put in any partners we might need, like a law office to help in legal topics.
