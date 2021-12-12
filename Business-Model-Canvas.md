@@ -41,6 +41,10 @@ Cycling is good for the joints. it improves balance and coordination and also of
 
 
 ### Key Activities
+As already mentioned, there will be the app #reCyclers for our product through which we can contact and communicate with our customers. For this, all technical components must be available, such as hardware, but also capacities must be planned in order to develop the application. As soon as the application has gone live, it can generate sales and generates a lot of sales for us. Therefore we have defined this as our first key activity.
+
+In order to have successful product, at first it is relevant that customers have access to it. Therefore a supplier/delivery team must be set up, with the help of which the bikes can be transported to the customers or the lockers that have been set up in trucks.
+The third and last key activity that we have identified relates to all issues relating to the maintenance of bicycles and lockers. This is necessary to be able to offer our customers the best possible service.
 
 
 ### Key Resources
