@@ -71,9 +71,11 @@ To 1. Folding Bikes:
 In order to go live with the product, the bicycles must first be purchased. Since the company “Brompton” was chosen, the following prices can be assumed (s. [Folding Bikes](https://github.com/gxc-challenge-winter21/gxc-team-4/wiki/Folding-Bikes))
 * Normal folding bike: 1,695 €
 * eBike: 3.495 €
+
 Since we will be ordering the bikes in large numbers, we can assume that Brompton will offer good discounts. This results in the following prices:
 * Normal folding bike: 1,350 €
 * eBike: 2,800 €
+
 Talks are held with customers who are interested in the bikes before the product is launched. However, it is still relevant to estimate in advance how many bikes have to be ordered from Brompton:
 * Regular folding bike: 10,000
 * eBike: 2,500
