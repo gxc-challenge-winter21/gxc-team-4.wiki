@@ -119,3 +119,12 @@ All in all, we have to reckon with the following costs for the product in the fi
 
 
 ### Revenue Streams
+As already described, we pursue the B2B strategy, which means that our product is developed for companies and schools / universities as customers. These offer the product for your employees or pupils and students. They can choose which pricing strategy is suitable for them:
+
+1. Short term
+The price we set here is 200 € per month for normal folding bikes and 350 € per month for e-bikes.
+
+2. Long term
+The price we set here is 100 € per month for normal folding bikes and 200 € per month for e-bikes. In order to meet customers' needs, train tickets, each valid for one month and covering the entire transport network of the corresponding region, can be booked.
+
+With both variants, a locker costs 15 € per month.
