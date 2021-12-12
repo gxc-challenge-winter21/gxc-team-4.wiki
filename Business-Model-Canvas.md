@@ -23,8 +23,25 @@ For our Customer Relationships we are also offering the Companyes to print custo
 In addition to the subscription model we also provide maintenance for the bikes and a reward system for all employes to insentivise the use of environmentally friendly transportation.
 
 ### Value Proposition
+For our Value Proposition we focused on 3 main aspects. The enviormental aspect, the financial aspect and the health benefits.
+In Germany there are 13 million regular commuters. They travel a total of almost 440 million km every day. 73.4% of these are covered by cars. 
+With average CO2 emissions of 200 g/km this brings us to 64,504 tonnes of CO2 emissions from commuter traffic each working day. 
+Because of these significant emissions, commuting plays an important role in calculating a company's carbon footprint. 
+A commuter using his car has a CO2 footprint of 13.6kg per day.
+Assuming that an employee travels 80% of his journey by public transport and uses a folding bike for the last 20%, CO2 emissions can be reduced by 75% 
+
+The recycler bikes will cost about 100 – 250€ a month, depending on the included train tickets, the average price for a Company car is about 1150€. So for the price of a company car, up to 10 reCycler subscriptions could be concluded.
+
+The US Department of Health and Human Services recommends that adults should get 150 to 300 minutes of cardio exercise per week. Divided over 5 working days, that's just 15-30 minutes each way.
+A study from 2017 showed that people who cycle to work have a lower risk of cardiovascular disease, cancer and premature death. 
+Also cardio exercise like cycling can help losing weight. 
+Slow outdoor cycling for example burns about 710 calories per hour
+There are many other health benefits that cycling helps with such as
+Cycling is good for the joints. it improves balance and coordination and also offers mental health benefits
+
 
 ### Key Activities
+
 
 ### Key Resources
 Our Key Resources can be divided into 3 main Groups. The Digital, Physical and Human Resources.
