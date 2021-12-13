@@ -5,6 +5,14 @@ Below you will find our complete, final Empathy Map Canvas, which you can also d
 
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/20211025_empathy_map_canvas_team4.png)
 
+After we had identified the individual persona, we were able to answer the individual questions step by step:
+1. Who are we empathizing with?
+2. What do they need to do?
+3. What do they see?
+4. What do they say?
+5. What do they do?
+6. What do they hear?
+7. What do they think and feel?
 
 ### Business (costumers)
 asdf
