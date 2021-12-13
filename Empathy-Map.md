@@ -6,3 +6,8 @@ Below you will find our complete, final Empathy Map Canvas, which you can also d
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/20211025_empathy_map_canvas_team4.png)
 
 
+### Business (costumers)
+asdf
+
+### Commuters (users)
+adf
