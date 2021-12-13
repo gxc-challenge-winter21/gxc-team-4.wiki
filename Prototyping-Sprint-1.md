@@ -21,3 +21,8 @@ Prototyping is an essential part of developing new ideas and business models. We
 [Figma Prototype 1](https://www.figma.com/file/HYdziUK5fioQUm6lxr5923/Smartphone-App?node-id=10%3A27)
 
 Since the first prototype was only intended to provide the layout and serve as orientation, we did not give much thought to the visual appearance of the user interface. This enabled us to start with the second prototype before the first feedback session. The results of the second prototype are described in the Prototyping Sprint 2 section.
+
+## Lessons learned
+After we had finished the first prototype, it was important to us that the team listened carefully to the prototype and together we worked out which parts we wanted to adopt, which we wanted to improve and which we wanted to leave out in the next prototype.
+
+
