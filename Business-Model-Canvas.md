@@ -57,7 +57,15 @@ The human resources are going to be a delivery team that delivers the lockers an
 The partners for this project are very important so we decided to put in any partners we might need, like a law office to help in legal topics.
 Also we considered the companies and universities as partners to get more people to use the service.
 
-For the main partners we see four key players that are essential for the service to work. 
+For the main partners we see four key players that are essential for the service to work:
+* DeutscheBahn
+* Brompton Bikes
+* Locker manufacturer (in this case: The Bike Storage Company)
+* Bike repair shops
+
+The DeutscheBahn will help with providing train tickets for the bundle option. As the DeutscheBahn is also the parten company of DB Connect this would be one of the most invovled partners and would need to help with funding of the service until it generates a profit.
+The folding bikes will be bought from Brompton Bikes and the lockers from The Storage Company.
+The last key partner are repair shops, at best they should be local shops and therefore this service would also generate a higher social value and support small businesses.
 
 ### Cost Structure
 In order to gain an overview of the cost structure, it is first relevant to identify the areas in which there are costs:
