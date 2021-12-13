@@ -34,4 +34,12 @@ Add:
 * To create a more pleasant introduction to the app, we want to add a main screen in the next prototypes. On this screen, the user will be provided with quick links to predefined functions that have not yet been defined.
 * In order to create a better user experience, we want to display suitable icons in the bottom navigation bar as well as in other suitable places in the next prototype. This will make it clearer to the user which functions are hidden behind the buttons.
 * The Eco Point Shop Screen will be implemented in the next prototype. Here, the user will be able to exchange the Eco Points he or she receives for predefined products.
+* One of the main points for the second prototype is the implementation of the bike renting user flow. As this is the core feature of the app, we have deliberately scheduled the concrete implementation for the second prototype in order to work out the ideas for it as concretely as possible. In order to communicate our business logic as clearly as possible to the user, bike renting should be divided into two different renting functions in the app. On the one hand, short term renting, which offers short-term access to bikes in the company lockers. And on the other hand the Long Term renting which allows users to get a customised folding bike in combination with a ticket for public transport.
+
+Keep:
+* As we were all very happy with the 3 tab layout of the app, which was controlled via the bottom navigation bar, we decided to adopt this for the second prototype as well.
+* The header which shows the current status of the EcoPoints, our app logo and the profile seemed to make sense to all of us. Therefore, we decided to adopt it for the next prototype.
+
+Improve:
+* 
 
