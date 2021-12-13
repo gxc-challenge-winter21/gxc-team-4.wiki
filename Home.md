@@ -1,4 +1,4 @@
-![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/Header%20V2.png)
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/Header%20V2.jpg)
 
 # Team #reCyclers
 Welcome to our Teams Wiki. In the next few pages we will show you the process of developing the idea of #reCyclers. The Wiki is separated in the main stages of the project.
