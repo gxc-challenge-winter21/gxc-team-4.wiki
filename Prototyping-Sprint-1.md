@@ -23,6 +23,15 @@ Prototyping is an essential part of developing new ideas and business models. We
 Since the first prototype was only intended to provide the layout and serve as orientation, we did not give much thought to the visual appearance of the user interface. This enabled us to start with the second prototype before the first feedback session. The results of the second prototype are described in the Prototyping Sprint 2 section.
 
 ## Lessons learned
-After we had finished the first prototype, it was important to us that the team listened carefully to the prototype and together we worked out which parts we wanted to adopt, which we wanted to improve and which we wanted to leave out in the next prototype.
+After we had finished the first prototype, it was important to us that the team listened carefully to the prototype and together we worked out which parts we wanted to adopt, which we wanted to improve and which we wanted to leave out in the next prototype. To do so we had a meeting an created a canvas about the first prototype.
 
+![Prototype 1 Review Canvas](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/grafik.png)
+
+Drop:
+* The navigation to the profile screen via the profile icon in the upper right corner as well as via the profile tap in the lower right corner seemed superfluous to us. Therefore, we have decided for the next prototype that we can use the tab in the bottom right-hand corner for other functions and that navigation to the profile screen will only be possible via the profile icon in the top right-hand corner.
+
+Add:
+* To create a more pleasant introduction to the app, we want to add a main screen in the next prototypes. On this screen, the user will be provided with quick links to predefined functions that have not yet been defined.
+* In order to create a better user experience, we want to display suitable icons in the bottom navigation bar as well as in other suitable places in the next prototype. This will make it clearer to the user which functions are hidden behind the buttons.
+* The Eco Point Shop Screen will be implemented in the next prototype. Here, the user will be able to exchange the Eco Points he or she receives for predefined products.
 
