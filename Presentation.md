@@ -1,4 +1,6 @@
 # Elevator Pitch
+Business company cars are expensive, they take up a lot of room, and they contribute to carbon emissions. We, #reCyclers, created a business model where we can provide companies and private schools the services of integrating the Brompton folding-bikes with the Deutsche Bahn train system. We are offering package deals that could be for long-term or short-term subscription. This offer includes the folding bikes, train tickets, maintenance, an app that will be tailored to your business, and bike lockers for the short-term subscription. With these services, #reCyclers can help your business cut some costs and still be able to provide your employees a sustainable and healthy way to go to work. 
+
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_elevator_pitch.png)
 Link to the PDF version of the [elevator pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_elevator_pitch.pdf)
 # Final Presentation
