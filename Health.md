@@ -1,9 +1,9 @@
 Health
 
-In Germany alone there are 13 million regular commuters. They travel a total of almost 440 million km every day. To put that in perspective, that is about 3 times the distance from the earth to the sun.
-Of these millions of kilometres, 73.4% are covered by cars. 
-With average CO2 emissions of 200 g/km this brings us to 64,504 tonnes of CO2 emissions from commuter traffic alone. And that’s not in one year, but on every working day.
-Because of these significant emissions, commuting plays an important role in calculating a company's carbon footprint. 
-Using the figures already mentioned, a commuter using his car has a CO2 footprint of 13.6kg per day.
-Assuming that an employee travels 80% of his journey by public transport and uses a folding bike for the last 20%, CO2 emissions can be reduced by 75% 
-Companies that want to reduce their carbon emissions should therefore focus on the way their employees get to work each day. And consider using more Public Transport in combination with Folding Bikes.
+The US Department of Health and Human Services recommends that adults should get 150 to 300 minutes of cardio exercise per week. While few people spend that much time in the gym, commuters can easily do this on their way to work. Divided over 5 working days, that's just 15-30 minutes each way.
+A study from 2017 examined the benefits of the so called "active commute". It showed that people who cycle to work have a lower risk of cardiovascular disease, cancer and premature death. In fact, the health benefits of cycling to work may be even greater than the benefits of walking.
+Also cardio exercise like cycling can help losing weight. 
+Slow outdoor cycling for example burns about 710 calories per hour
+There are many other health benefits that cycling helps with such as
+Cycling is good for the joints. it improves balance and coordination and also offers mental health benefits
+
