@@ -1,0 +1,31 @@
+To gather feedback for our general business idea and our prototype we had an interview and a survey.
+
+### Interview with Tobias Plath (Consultant in the IT sector)
+
+<br>**Do you use a bike in your free time?**
+
+_No._
+
+<br>**Do you have concerns that driving a folding bike is less comfortable than driving a conventional bike?**
+
+_I have very little concerns. As I have already been driving a folding bike I know that they are less comfortable, but that would not prevent me of using a folding bike._
+
+<br>**Which of our Services could you use in your everyday working life?**
+
+_None, as I live close to a train station and the way from my home to the train station is too short._
+
+<br>**Did you miss any function in the App?**
+
+_No._
+
+<br>**Which of our main values has convinced you the most to use our service?**
+
+_The fitness aspect._
+
+<br>**What do you think of our B2B pricing strategy?**
+
+_It makes sense to give the Companies the choice how much of the price is paid by the employees. Some companies will choose to promote the program by offering it for free and others won’t._
+
+<br>**Could you imagine using a folding bike instead of a company car?**
+
+_This would be a considerable option for me._
