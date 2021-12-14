@@ -1,10 +1,9 @@
-# Home
-
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/reCyclers_logo.png)
-- [Home](Home)
+### [Home](Home)
 
 ***
-# Research
+### Kick-Start
+#### Research
 - [Rail](Rail)
 - [Bikes](Bikes)
 - [Rental Bikes](Rental-Bikes)
@@ -15,20 +14,24 @@
 - [Environment](Environment)
 
 ***
-# Problem Solving
-- [Empathy Map](Empathy-Map)
-- [Problem Statement](Problem-Statement)
+### Nailing the Problem
+[Empathy Map](Empathy-Map)
+<br>[Problem Statement](Problem-Statement)
 
 ***
-# Business Model Canvas
-- [Business Model Canvas](Business-Model-Canvas)
+### Ideating
+Storyboard (Missing)
 
 ***
-# The Prototype
- - [Prototyping Sprint 1](Prototyping-Sprint-1)
- - [Prototyping Sprint 2](Prototyping-Sprint-2)
+### The Business side of things
+[Business Model Canvas](Business-Model-Canvas)
 
 ***
-# Final Presentation
- - [Elevator Pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/wiki/Presentation#elevator-pitch)
- - [Presentation](Presentation/#final-presentation)
+### Prototyping
+[Prototyping Sprint 1](Prototyping-Sprint-1)
+<br>[Prototyping Sprint 2](Prototyping-Sprint-2)
+
+***
+### The Finishing Line
+[Elevator Pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/wiki/Presentation#elevator-pitch)
+<br>[Presentation](Presentation/#final-presentation)
