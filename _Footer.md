@@ -1,1 +1,1 @@
-https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/vers2.PNG
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/vers2.PNG)
