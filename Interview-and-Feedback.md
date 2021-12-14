@@ -38,4 +38,12 @@ _This would be a considerable option for me._
 The goal of this survey was to see how well the concept of this service is received with a wider spectrum of people.
 In the beginning of the survey is a short description of the service, similar to the what people might hear of the service, and the different questions to first cluster the groups and the how well these would adopt the service.
 
-Below you can see the results of the survey. 
+Tho most important indicator for us was how many would try the service, where we got a very positive feedback with 56,1% would likely or very likely use the service and therefore substitute or expand their current mode of transportation.
+In particular was it very suprising that out of the 19 people, who commute only by car, ten were likely to use the service which would reduce carbon emission massively. Furhter the clear main reason for the switch was stated to be the environment, this shows the willingness of people to change their behaviour in order to save the planet.
+
+Below you can see the complete results of the survey. For a table please click [here ](https://docs.google.com/spreadsheets/d/1nKflVsF6zvrTtV3MZHT50uMoiVuzrWmUzGWlcfPyO18/edit?usp=sharing).
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/reCyclers_survey-1.png)
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/reCyclers_survey-2.png)
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/reCyclers_survey-3.png)
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/reCyclers_survey-4.png)
+![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/reCyclers_survey-5.png)
