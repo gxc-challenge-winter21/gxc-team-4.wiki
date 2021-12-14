@@ -1,6 +1,6 @@
 To gather feedback for our general business idea and our prototype we had an interview and a survey.
 
-### Interview with Tobias Plath (Consultant in the IT sector)
+## Interview with Tobias Plath (Consultant in the IT sector)
 
 <br>**Do you use a bike in your free time?**
 
@@ -29,3 +29,13 @@ _It makes sense to give the Companies the choice how much of the price is paid b
 <br>**Could you imagine using a folding bike instead of a company car?**
 
 _This would be a considerable option for me._
+
+
+***
+
+
+## Survey
+The goal of this survey was to see how well the concept of this service is received with a wider spectrum of people.
+In the beginning of the survey is a short description of the service, similar to the what people might hear of the service, and the different questions to first cluster the groups and the how well these would adopt the service.
+
+Below you can see the results of the survey. 
