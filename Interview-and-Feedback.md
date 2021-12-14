@@ -1,4 +1,5 @@
 To gather feedback for our general business idea and our prototype we had an interview and a survey.
+The interview was more in regards of direct and specific feedback to our prototype and how the person was thinking about the idea, while the survey should cover more people with less information about the idea and see how well the general public would react to such idea.
 
 ## Interview with Tobias Plath (Consultant in the IT sector)
 
