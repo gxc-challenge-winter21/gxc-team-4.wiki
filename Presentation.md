@@ -4,7 +4,7 @@ Business company cars are expensive, they take up a lot of room, and they contri
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_elevator_pitch.png)
 Link to the PDF version of the [elevator pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/20211210_elevator_pitch.pdf)
 # Final Presentation
-The final presentation was a 15-min presentation. We presented to Deutsche Bahn, challenge giver. The different sections were separated among team members. We discussed our storyboard, business model canvas, digital prototype, challenge contribution, and wrap of our experience. We used a professional video to explain our prototype.
+The final presentation was a 15-min presentation. We presented to Deutsche Bahn, our challenge giver. The different sections were separated among team members. We discussed our storyboard, business model canvas, digital prototype, challenge contribution, and wrap of our experience. We used a professional video to explain our digital prototype.
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie1.PNG)
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie2.PNG)
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Presentation/Folie3.PNG)
