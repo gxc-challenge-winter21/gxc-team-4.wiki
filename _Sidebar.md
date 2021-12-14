@@ -20,7 +20,7 @@
 
 ***
 ### Ideating
-Storyboard (Missing)
+[Storyboard](Storyboard)
 
 ***
 ### The Business side of things
