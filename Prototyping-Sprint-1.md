@@ -41,5 +41,8 @@ Keep:
 * The header which shows the current status of the EcoPoints, our app logo and the profile seemed to make sense to all of us. Therefore, we decided to adopt it for the next prototype.
 
 Improve:
-* 
+* For the next prototype, we will expand the existing search screen and introduce a series of interactions that bring the user intuitively to his goal.
+* We also want to keep the Routing Suggestion Card. For the next prototype, however, we will slightly adapt its layout and make it more visually appealing.
+* The Profile Screen will be kept for the next prototype. However, more features will be added to allow the user to better customise their profile and access more app features.
+* The biggest improvement for the next prototype will be a major overhaul of the UI theme. We don't want to change the existing UI theme completely but only optimise the visual appearance.
 
