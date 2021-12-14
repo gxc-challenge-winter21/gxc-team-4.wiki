@@ -8,7 +8,7 @@
 These links are accounts of students who traveled to the Netherlands to research about their bike-sharing system:
 https://coordinates.ce.gatech.edu/dutch-transit-bike-train-and-tram 
 https://coordinates.ce.gatech.edu/tags/netherlands-post-number/7-transit-and-bike-integration 
-*The Dutch have a huge parking garage for bikes in the train station, also one could bike to the garage or sometimes they have a train. 
+* The Dutch have a huge parking garage for bikes in the train station, also one could bike to the garage or sometimes they have a train. 
 
 ### Bikes in Germany
 Bike usage and statistics in urban and rural areas in Germany:
