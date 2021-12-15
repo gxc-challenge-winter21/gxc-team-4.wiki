@@ -36,3 +36,4 @@
 ### The Finishing Line
 [Elevator Pitch](https://github.com/gxc-challenge-winter21/gxc-team-4/wiki/Presentation#elevator-pitch)
 <br>[Presentation](Presentation/#final-presentation)
+<br>[EUAccel by EIT](EUAccel-by-EIT)
