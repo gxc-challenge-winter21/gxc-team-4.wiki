@@ -12,7 +12,7 @@ Firstly we added the "Search" function from the first prototype in a similar way
 
 #### Search
 
-For the "Search" function we picked a Simple Layout while keeping the functionality from the first prototype.
+For the "Search" function we picked a simple layout while keeping the functionality from the first prototype.
 
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/SearchFunction.jpg)
 
