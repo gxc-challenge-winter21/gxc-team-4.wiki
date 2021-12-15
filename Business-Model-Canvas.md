@@ -60,8 +60,8 @@ Also we considered the companies and universities as partners to get more people
 For the main partners we see four key players that are essential for the service to work:
 * [DeutscheBahn](https://www.bahn.de/)
 * [Brompton Bikes](https://www.brompton.com/)
-* Locker manufacturer (in this case: The Bike Storage Company)
-* [Bike repair shops](https://www.thebikestoragecompany.co.uk/)
+* Locker manufacturer (in this case: [The Bike Storage Company](https://www.thebikestoragecompany.co.uk/))
+* Bike repair shop
 
   DeutscheBahn will help with providing train tickets for the bundle option. As the DeutscheBahn is also the parten company of DB Connect this would be one of the most invovled partners and would need to help with funding of the service until it generates a profit.
 The folding bikes will be bought from Brompton Bikes and the lockers from The Storage Company.
