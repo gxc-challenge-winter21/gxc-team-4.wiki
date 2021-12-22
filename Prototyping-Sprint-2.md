@@ -22,7 +22,7 @@ The long term rental process is separated in four parts to make it look clean. I
 
 ![](https://github.com/gxc-challenge-winter21/gxc-team-4/blob/main/Pictures/LongTermRental.jpg)
 
-[Link to Figma Prototype](https://www.figma.com/proto/morvj8YPCsE4SYEr4Q6SQX/iOS-14-UI-Kit-for-Figma-(Community)?node-id=892%3A13172&scaling=scale-down&page-id=890%3A13069&starting-point-node-id=890%3A13071)
+[Link to Figma Prototype 2](https://www.figma.com/proto/morvj8YPCsE4SYEr4Q6SQX/iOS-14-UI-Kit-for-Figma-(Community)?node-id=892%3A13172&scaling=scale-down&page-id=890%3A13069&starting-point-node-id=890%3A13071)
 
 ### App Presentation
 
